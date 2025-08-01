@@ -18,8 +18,8 @@ Mein Herzstück und wichtigstes Projekt ist aktuell das Wirtschaftssystem **easy
 
 Entdecke die Vielfalt meiner Open-Source FiveM-Skripte. Jedes Skript ist darauf ausgelegt, deinen Server zu bereichern und dir maximale Kontrolle zu geben.
 
-* **easyCore
-* **easyEconomy & easyShop2.0**: Das umfassende Wirtschaftssystem für deinen Server mit einem flexiblen Shopsystem. [Link zu easyEconomy/easyShop Wiki-Seite]
+* **easyCore**: Utils und Kernfunktionen meiner Scripts. Ohne dies geht nichts
+* **easyEconomy & easyShop2.0**: Das umfassende Wirtschaftssystem für deinen Server mit einem flexiblen Shopsystem.
 * ... und viele weitere!
 
 **🔗 Eine komplette Übersicht und Details findest du auf meiner [offiziellen Webseite](https://easy-dev.de/scripts) unter dem Bereich "Scripts".**
