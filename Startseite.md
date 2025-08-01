@@ -18,14 +18,11 @@ Mein Herzstück und wichtigstes Projekt ist aktuell das Wirtschaftssystem **easy
 
 Entdecke die Vielfalt meiner Open-Source FiveM-Skripte. Jedes Skript ist darauf ausgelegt, deinen Server zu bereichern und dir maximale Kontrolle zu geben.
 
+* **easyCore
 * **easyEconomy & easyShop2.0**: Das umfassende Wirtschaftssystem für deinen Server mit einem flexiblen Shopsystem. [Link zu easyEconomy/easyShop Wiki-Seite]
-* **easyJobSystem**: Ein modulares und erweiterbares Job-System. [Link zu easyJobSystem Wiki-Seite]
-* **easyInventory**: Verbessert das Standardinventar mit zusätzlichen Funktionen. [Link zu easyInventory Wiki-Seite]
-* **easyBanking**: Ein sicheres und funktionsreiches Bankensystem. [Link zu easyBanking Wiki-Seite]
 * ... und viele weitere!
 
-**🔗 Eine komplette Übersicht und Details findest du auf meiner [offiziellen Webseite](http://localhost:5173/scripts) unter dem Bereich "Scripts".**
-*(Hinweis: Denke daran, `http://localhost:5173/scripts` durch deine Produktiv-Domain zu ersetzen, sobald die Seite live ist!)*
+**🔗 Eine komplette Übersicht und Details findest du auf meiner [offiziellen Webseite](https://easy-dev.de/scripts) unter dem Bereich "Scripts".**
 
 ---
 
@@ -33,8 +30,8 @@ Entdecke die Vielfalt meiner Open-Source FiveM-Skripte. Jedes Skript ist darauf 
 
 Um meine Skripte zu nutzen, benötigst du einen gültigen Lizenzkey. Dies hilft, die Integrität meiner Arbeit zu schützen und Missbrauch zu verhindern, während ich sie weiterhin Open-Source halten kann.
 
-* **Key Generieren & Verwalten**: Besuche meine [Lizenzverwaltung](http://localhost:5173/keys), um deine Keys zu generieren und die zugehörigen IP-Adressen zu verwalten.
-*(Hinweis: Denke daran, `http://localhost:5173/keys` durch deine Produktiv-Domain zu ersetzen, sobald die Seite live ist!)*
+* **Key Generieren & Verwalten**: Besuche meine [Lizenzverwaltung](https://easy-dev.de/keys), um deine Keys zu generieren und die zugehörigen IP-Adressen zu verwalten.
+*(Hinweis: Denke daran, `https://easy-dev.de/keys` durch deine Produktiv-Domain zu ersetzen, sobald die Seite live ist!)*
 
 ---
 
@@ -42,9 +39,9 @@ Um meine Skripte zu nutzen, benötigst du einen gültigen Lizenzkey. Dies hilft,
 
 Hast du Fragen, benötigst Support oder möchtest Feedback geben? Zögere nicht, mich zu kontaktieren!
 
-* **E-Mail**: [deine-email@example.com](mailto:deine-email@example.com)
-* **Discord**: [DeinDiscordName#1234 oder Link zu deinem Discord-Server]
-* **GitHub**: Besuche mein [GitHub-Profil](https://github.com/dein-github-name), um alle Repositories zu sehen und Issues zu melden.
+* **E-Mail**: [easy.development.studio@gmail.com](mailto:easy.development.studio@gmail.com)
+* **Discord**: [@cmei94]
+* **GitHub**: Besuche mein [GitHub-Profil](https://github.com/cmei94/easyDevelopment/), um alle Repositories zu sehen und Issues zu melden.
 
 ---
 
