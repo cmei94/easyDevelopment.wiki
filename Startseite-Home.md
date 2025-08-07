@@ -1,0 +1,48 @@
+# Willkommen bei EasyDevelopment! 🎉
+
+Hallo und herzlich willkommen auf dem offiziellen Wiki von EasyDevelopment!
+
+Hier findest du umfassende Informationen zu meinen FiveM-Skripten, Anleitungen zur Installation, detaillierte Konfigurationsmöglichkeiten und vieles mehr. Mein Ziel ist es, hochwertige, performante und fehlerfreie Ressourcen für deinen FiveM-Server zu entwickeln.
+
+---
+
+## Über EasyDevelopment
+
+Ich bin der Entwickler hinter EasyDevelopment. Meine Reise im Schreiben von Lua-Skripten für FiveM begann im Jahr 2022. Seitdem habe ich mich kontinuierlich weiterentwickelt, stets mit dem Fokus auf **hohe Performance und Fehlerfreiheit** meiner Skripte. Die Verbesserung meiner UI-Design-Fähigkeiten ist ein weiterer wichtiger Bereich, an dem ich aktiv arbeite.
+
+Mein Herzstück und wichtigstes Projekt ist aktuell das Wirtschaftssystem **easyEconomy** in Kombination mit **easyShop2.0**.
+
+---
+
+## Unsere Skripte
+
+Entdecke die Vielfalt meiner Open-Source FiveM-Skripte. Jedes Skript ist darauf ausgelegt, deinen Server zu bereichern und dir maximale Kontrolle zu geben.
+
+* **easyCore**: Utils und Kernfunktionen meiner Scripts. Ohne dies geht nichts
+* **easyEconomy & easyShop2.0**: Das umfassende Wirtschaftssystem für deinen Server mit einem flexiblen Shopsystem.
+* ... und viele weitere!
+
+**🔗 Eine komplette Übersicht und Details findest du auf meiner [offiziellen Webseite](https://easy-dev.de/scripts) unter dem Bereich "Scripts".**
+
+---
+
+## Lizenzierung & Nutzung
+
+Um meine Skripte zu nutzen, benötigst du einen gültigen Lizenzkey. Dies hilft, die Integrität meiner Arbeit zu schützen und Missbrauch zu verhindern, während ich sie weiterhin Open-Source halten kann.
+
+* **Key Generieren & Verwalten**: Besuche meine [Lizenzverwaltung](https://easy-dev.de/keys), um deine Keys zu generieren und die zugehörigen IP-Adressen zu verwalten.
+
+---
+
+## Support & Kontakt
+
+Hast du Fragen, benötigst Support oder möchtest Feedback geben? Zögere nicht, mich zu kontaktieren!
+
+* **E-Mail**: [easy.development.studio@gmail.com](mailto:easy.development.studio@gmail.com)
+* **Discord**: [@cmei94]
+* **GitHub**: Besuche mein [GitHub-Profil](https://github.com/cmei94/easyDevelopment/), um alle Repositories zu sehen und Issues zu melden.
+
+---
+
+**Vielen Dank für dein Interesse an EasyDevelopment!**
+
